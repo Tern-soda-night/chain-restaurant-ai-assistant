@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+node_modules/
+dist/
+.tmp-test/
+.env
+.env.*
+!.env.example

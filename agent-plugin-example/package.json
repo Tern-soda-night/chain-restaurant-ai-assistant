@@ -1,0 +1,15 @@
+{
+  "name": "lantern-restaurant-agent-plugin-example",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Platform-neutral example that adapts Lantern Restaurant MCP tools to an agent plugin API.",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "rm -rf .tmp-test && tsc --target ES2022 --module NodeNext --moduleResolution NodeNext --strict --outDir .tmp-test index.ts tests/plugin.test.ts && node .tmp-test/tests/plugin.test.js && rm -rf .tmp-test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "lantern-restaurant-demo",
+  "display_name": "灯火餐饮 Demo Group 信息查询",
+  "description": "通过本地 MCP Server 查询三家虚构门店的信息、菜单、演示 Wi-Fi 和活动。",
+  "version": "1.0.0",
+  "license": "MIT",
+  "category": "Portfolio Demo",
+  "keywords": ["连锁餐饮", "门店查询", "营业时间", "招牌菜", "Wi-Fi", "活动"],
+  "mcp_server": {
+    "transport": "stdio",
+    "command": "python3",
+    "args": ["mcp-server/app.py"]
+  },
+  "tools": [
+    {
+      "name": "get_restaurant_info",
+      "description": "查询门店地址、电话和营业时间。",
+      "inputSchema": {"type": "object", "properties": {"shop_name": {"type": "string"}}, "required": ["shop_name"]},
+      "annotations": {"readOnlyHint": true, "destructiveHint": false, "idempotentHint": true, "openWorldHint": false}
+    },
+    {
+      "name": "get_specialty_info",
+      "description": "查询门店推荐菜和演示酒水。",
+      "inputSchema": {"type": "object", "properties": {"shop_name": {"type": "string"}, "top_n": {"type": "integer", "minimum": 1, "maximum": 20}}, "required": ["shop_name"]},
+      "annotations": {"readOnlyHint": true, "destructiveHint": false, "idempotentHint": true, "openWorldHint": false}
+    },
+    {
+      "name": "get_wifi_info",
+      "description": "查询明确标记为虚构数据的演示 Wi-Fi。",
+      "inputSchema": {"type": "object", "properties": {"shop_name": {"type": "string"}}, "required": ["shop_name"]},
+      "annotations": {"readOnlyHint": true, "destructiveHint": false, "idempotentHint": true, "openWorldHint": false}
+    },
+    {
+      "name": "get_latest_news",
+      "description": "查询全品牌或指定门店的演示活动。",
+      "inputSchema": {"type": "object", "properties": {"shop_name": {"type": "string"}, "top_n": {"type": "integer", "minimum": 1, "maximum": 20}}, "required": []},
+      "annotations": {"readOnlyHint": true, "destructiveHint": false, "idempotentHint": true, "openWorldHint": false}
+    }
+  ]
+}

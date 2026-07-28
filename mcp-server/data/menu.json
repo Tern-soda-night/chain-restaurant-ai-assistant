@@ -1,0 +1,7 @@
+[
+  {"store_id": "*", "name": "炭火鸡腿串", "category": "招牌菜", "description": "现点现烤，外焦里嫩。", "recommendation": 98},
+  {"store_id": "*", "name": "青柠气泡清酒", "category": "演示酒水", "description": "低酒精、清爽型的虚构示例饮品。", "recommendation": 92},
+  {"store_id": "store-chaoyang", "name": "椒盐鱿鱼须", "category": "招牌菜", "description": "适合分享的下酒小食。", "recommendation": 90},
+  {"store_id": "store-haidian", "name": "山椒烤饭团", "category": "招牌菜", "description": "外脆内软，适合搭配热茶。", "recommendation": 89},
+  {"store_id": "store-fengtai", "name": "味噌烤茄子", "category": "招牌菜", "description": "咸甜味噌与炭火香气的组合。", "recommendation": 91}
+]

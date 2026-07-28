@@ -1,0 +1,5 @@
+[
+  {"id": "event-brand-summer", "scope": "brand", "title": "夏日分享菜单（演示活动）", "description": "两人分享套餐，内容与价格均为虚构演示。", "start": "2026-07-01", "end": "2026-08-31"},
+  {"id": "event-chaoyang-weekday", "scope": "store-chaoyang", "title": "朝阳店工作日晚餐主题", "description": "周一至周四的主题小食，现场供应以门店为准。", "start": "2026-07-15", "end": "2026-09-30"},
+  {"id": "event-haidian-tasting", "scope": "store-haidian", "title": "海淀店新品试饮（演示活动）", "description": "新品试饮名额为虚构示例，不产生实际预约。", "start": "2026-08-01", "end": "2026-08-15"}
+]
